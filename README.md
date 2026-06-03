@@ -1,4 +1,4 @@
-#MFA Code Generator
+# MFA Code Generator
 A simple script to generate MFA QR codes that can be scanned using apps like Google Authenticator or Authy. By providing your secret key and account details, the script will create a scannable QR code.
 
 
