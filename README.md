@@ -21,5 +21,5 @@ pip install -r requirements.txt
 ### 2. Run The Script
 Use the following command to create your authentictor code.
 ```bash
-python main.py --service name-of-service --account account-name --secret secret-key
+python main.py --service <name-of-service> --account <account-name> --secret <secret-key>
 ```
